@@ -50,7 +50,7 @@ docker container prune $(docker ps -q)
 docker ps -a
 ```
 
-![Тут нужен скриншот вывода]()
+
 
 - Опционально можно удалить ненужные образы. Показать текущие образы:
 ```shell
@@ -79,7 +79,6 @@ docker rmi $(docker images -q)
 docker search nginx
 ```
 
-![Скрин вывода поиска по слову nginx](img/docker_screen.png)
 
 Так же готовый образ можно искать в **Docker Desktop**
 
@@ -111,11 +110,9 @@ docker images
 curl http://localhost/
 ```
 
-![Скрин вывода curl](img/curl_nginx.png)
+
 
 Способ 2 - [открыть http://localhost/ адрес в браузере](http://localhost/)
-
-![Скрин nginx в браузере](img/web_nginx.png)
 
 Опционально, если нужно только получить готовый образ, без создания и запуска контейнера, то
 ```shell
@@ -152,7 +149,7 @@ docker stop my-nginx
 docker rm my-nginx
 ```
 
-![Тут нужен скриншот вывода]()
+
 
 Если нужно создать ещё один контейнер из этого образа, то:
 ```shell
@@ -175,8 +172,6 @@ docker images
 docker rmi id_образа
 ```
 
-![Скрин состояния docker images](img/rm_image.png)
-
 ### 4. Проверить работу контейнера
 
 Можно снова установить и запустить Nginx (если его удаляли ранее)
@@ -189,7 +184,6 @@ docker run -d --name my-nginx -p 80:80 nginx
 docker images
 ```
 
-![Скрин образа](img/2_images.png)
 
 Показать только запущенные контейнеры
 ```shell
@@ -222,7 +216,7 @@ docker inspect my-nginx
 docker stats
 ```
 
-![](img/2_stats.png)
+
 
 
 > Выйти из мониторинга контейнеров можно по `Ctrl+C`
@@ -238,7 +232,7 @@ docker logs -f my-nginx
 ```
 > Выйти из логов в режиме ожидания можно по `Ctrl+C`
 
-![](img/logs.png)
+
 
 #### Управление контейнером
 
@@ -279,13 +273,13 @@ docker exec -it my-nginx sh
 ```shell
 uname -a
 ```
-![](img/uname.png)
+
 
 Получить больше информации об ОС контейнера
 ```shell
 cat /etc/os-release
 ```
-![](img/os_release.png)
+
 
 Установить **Fastfetch**
 ```shell
@@ -296,7 +290,6 @@ apt update && apt install -y fastfetch
 ```shell
 fastfetch
 ```
-![Вывод команды fastfetch](img/fastfetch.png)
 
 Можно установить ещё несколько приложений внутри Docker-контейнера:
 ```shell
@@ -317,7 +310,6 @@ htop
 cmatrix
 ```
 
-![Скрин вывода cmatrix]()
 
 > Выйти из `cmatrix` можно по **Q**
 
@@ -358,7 +350,6 @@ micro /usr/share/nginx/html/index.html
 
 [Проверить изменения на открытой странице >>](http://localhost/)
 
-![Скрин изменённой страницы в браузере](img/)
 
 Выйти из контейнера:
 ```shell
