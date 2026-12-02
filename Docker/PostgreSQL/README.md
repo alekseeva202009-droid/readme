@@ -60,22 +60,31 @@ docker run -d \
   -e POSTGRES_PASSWORD=mysecretpassword \
   postgres:alpine
 ```
+
+![task 1](/Docker/PostgreSQL/Screenshot%202026-12-02%20095032.png)
+
 Пароль очевиден: `mysecretpassword`
 
 Подключиться:
 ```shell
 docker exec -it my-postgres psql -U postgres
 ```
+![task 1](/Docker/PostgreSQL/Screenshot%202026-12-02%20095218.png)
+
 - Выполнить несколько демонстрационных команд, например:
 
 Получить список баз данных:
 ```sql
 \l
 ```
+![task 1](/Docker/PostgreSQL/Screenshot%202026-12-02%20095336.png)
+
 Получить версию:
 ```sql
 SELECT version();
 ```
+![task 1](/Docker/PostgreSQL/Screenshot%202026-12-02%20095438.png)
+
 выйти из БД
 ```sql
 exit
