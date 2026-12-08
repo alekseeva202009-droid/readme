@@ -20,3 +20,4 @@
 - [HTTP](/Docker/HTTP/Readme.md)
 - [Jira](/Docker/Jira/Readme.md)
 - [cAdvisor](/Docker/cAdvisor/Readme.md)
+- [File-sharing service](/Docker/File-sharing%20service/Readme.md)
