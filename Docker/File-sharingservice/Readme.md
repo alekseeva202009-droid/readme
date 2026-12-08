@@ -58,9 +58,9 @@ docker run -d \
   -v "$(pwd):/usr/local/apache2/htdocs/" \
   httpd:alpine
 ```
-![alt text](/Docker/File-sharing%20service/Screenshot%202026-12-08%20144301.png)
+![alt text](/Docker/File-sharingservice/Screenshot%202026-12-08%20144301.png)
 
 [Откройте в браузере: http://localhost:8084](http://localhost:8084)
 
-![alt text](/Docker/File-sharing%20service/Screenshot%202026-12-08%20144327.png)
+![alt text](/Docker/File-sharingservice/Screenshot%202026-12-08%20144327.png)
 
