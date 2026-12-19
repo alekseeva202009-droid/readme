@@ -30,7 +30,7 @@ docker build -t hello-world .
 docker run --rm hello-world
 ```
 
-![Скриншот из командной строки](/Dockerfile/HelloDocker/Readme.md)
+![Скриншот из командной строки](/Dockerfile/HelloDocker/Screenshot%202026-12-19%20170013.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
