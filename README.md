@@ -18,7 +18,7 @@ i'm a programmer
 - [DocerLabs](/Docker/Labs.md)
 
 ## Dockerfile
-- [Dockerfile](/Dockerfile/DokerFileNAME)
+- [Dockerfile](/Dockerfile/DokerFileNAME.md)
 
 
 ## Ссылка на репозиторий преподавателя
